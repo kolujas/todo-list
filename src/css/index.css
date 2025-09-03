@@ -1,0 +1,53 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+body{
+  background-color: #005a44;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #fff;
+}
+
+h1{
+  color: #fff;
+}
+
+.hidden{
+  display: none;
+}
+
+.tareas-agregadas{
+  padding-top: 2rem;
+}
+
+.proyecto{
+  padding: 2rem 0 0 1rem;
+}
+
+.campos-proyecto{
+  display: flex;
+  gap: 10px;
+}
+
+#nombre-proyecto{
+  outline: none;
+  border: .25rem;
+}
+
+button{
+  background-color: transparent;
+  outline: none;
+  border: 1px solid #52fff6;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover{
+  transition: 300ms;
+  background-color: #fff;
+  color: #00867b;
+  border: 1px solid #fff;
+}
+
