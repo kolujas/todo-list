@@ -5,52 +5,60 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
-  <title>Document</title>
+  <title>Todo list</title>
 </head>
 
 <body>
   <h1>Todo list</h1>
   <div class="container">
 
-    <div class="proyecto">
-      <div class="campos-proyecto">
-        <label for="nombre-proyecto">Nombre del proyecto</label>
-        <input type="text" id="nombre-proyecto">
-        <button id="crear-proyecto" class="material-symbols-outlined">
+    <div class="proyectos">
+      <form id="form-proyecto">
+        <div class="campos-proyecto">
+          <label for="input-proyecto">Nombre del proyecto</label>
+          <input type="text" id="input-proyecto">
+          <button type="submit" id="btn-proyecto" class="material-symbols-outlined">
             add
-        </button>
-      </div>
-
+          </button>
+        </div>
+      </form>
     </div>
 
-
-    <div class="tareas hidden">
-      <div class="agregar-tarea">
-        <label for="titulo">Agregar tarea</label>
-        <input type="text" id="titulo">
-      </div>
-
-      <textarea id="descripcion"></textarea>
-
-      <div class="fecha-tarea">
-        <label for="fecha">Elegir fecha</label>
-        <input type="date" id="fecha">
+    <form class="form-tarea hidden">
+      <div class="campo-tarea">
+        <label for="input-titulo">Agregar tarea</label>
+        <input type="text" id="input-titulo">
       </div>
 
       <div>
-       <button id="crear-tarea" class="material-symbols-outlined">
-            add
+        <label for="input-descripcion">Descripcion</label>
+        <textarea id="input-descripcion"></textarea>
+      </div>
+
+      <div class="campo-fecha">
+        <label for="input-fecha">Elegir fecha</label>
+        <input type="date" id="input-fecha">
+      </div>
+
+      <div class="campo-prioridad">
+        <label for="input-prioridad">Prioridad</label>
+        <select name="input-prioridad" id="input-prioridad">
+          <option value="baja">Baja</option>
+          <option value="media">Media</option>
+          <option value="alta">Alta</option>
+        </select>
+      </div>
+
+      <div>
+        <button type="submit" id="btn-tarea" class="material-symbols-outlined">
+          add
         </button>
       </div>
-    </div>
+    </form>
 
-    <div class="proyecto-agregado">
-      
-    </div>
+    <div class="lista-proyectos"></div>
+    <div class="lista-tareas"></div>
 
-    <div class="tareas-agregadas">
-
-    </div>
   </div>
 </body>
 
